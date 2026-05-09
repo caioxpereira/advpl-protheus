@@ -1,0 +1,4 @@
+interface:
+  display_name: "ADVPL Protheus"
+  short_description: "Ajuda para fontes ADVPL e rotinas Protheus"
+  default_prompt: "Use $advpl-protheus para criar, revisar ou explicar uma rotina ADVPL no Protheus."
